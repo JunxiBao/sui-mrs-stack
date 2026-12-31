@@ -1,0 +1,29 @@
+[
+  {
+    "name": "Reality",
+    "server": {
+      "enabled": true,
+      "server_name": "camouflage.example.com",
+      "reality": {
+        "enabled": true,
+        "handshake": {
+          "server": "127.0.0.1",
+          "server_port": 9443
+        },
+        "private_key": "<YOUR_REALITY_PRIVATE_KEY>",
+        "short_id": [
+          "<YOUR_SHORT_ID>"
+        ]
+      }
+    },
+    "client": {
+      "reality": {
+        "public_key": "<YOUR_REALITY_PUBLIC_KEY>"
+      },
+      "utls": {
+        "enabled": true,
+        "fingerprint": "chrome"
+      }
+    }
+  }
+]

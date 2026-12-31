@@ -1,0 +1,17 @@
+[Unit]
+Description=Traffic Audit Continuous Attribution Watcher (SNI/DNS/IP)
+After=network-online.target s-ui.service
+Wants=network-online.target
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/python3 /root/traffic_audit.py watch --interval 60 --log /var/log/traffic-audit.jsonl
+Restart=always
+RestartSec=5
+Nice=10
+MemoryMax=128M
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target

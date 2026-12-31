@@ -1,0 +1,11 @@
+# 1. Auto-renew SSL certificates (acme.sh)
+8 16 * * * "/root/.acme.sh"/acme.sh --cron --home "/root/.acme.sh" > /dev/null
+
+# 2. Daily disk & log hygiene
+30 4 * * * /usr/local/bin/cleanup.sh
+
+# 3. Subscription stack health watchdog (every 3 minutes)
+*/3 * * * * /usr/local/bin/sub-watchdog.sh
+
+# 4. Daily safe SQLite online backup of s-ui.db + sub-manager configs
+0 4 * * * sqlite3 /usr/local/s-ui/db/s-ui.db ".timeout 5000" ".backup /tmp/s-ui.db" && tar -czf /root/daily-vpn-backup.tar.gz /tmp/s-ui.db /root/sub-manager/ && rm -f /tmp/s-ui.db && chmod 600 /root/daily-vpn-backup.tar.gz

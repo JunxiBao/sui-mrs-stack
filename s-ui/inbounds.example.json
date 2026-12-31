@@ -1,0 +1,13 @@
+[
+  {
+    "type": "vless",
+    "tag": "vless-reality",
+    "tls_id": 1,
+    "enable": 1,
+    "options": {
+      "listen": "::",
+      "listen_port": 443,
+      "transport": {}
+    }
+  }
+]

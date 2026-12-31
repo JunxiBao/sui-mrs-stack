@@ -1,0 +1,18 @@
+[
+  {
+    "type": "direct",
+    "tag": "direct",
+    "options": {}
+  },
+  {
+    "type": "socks",
+    "tag": "us-residential-socks5",
+    "options": {
+      "server": "<YOUR_UPSTREAM_SOCKS5_HOST>",
+      "server_port": 1080,
+      "version": "5",
+      "username": "<YOUR_SOCKS5_USERNAME>",
+      "password": "<YOUR_SOCKS5_PASSWORD>"
+    }
+  }
+]

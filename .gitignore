@@ -1,0 +1,19 @@
+# Secrets, certs, and runtime state
+.env
+*.db
+*.db-shm
+*.db-wal
+*.key
+*.pem
+*.cer
+*.crt
+*.tar.gz
+*.log
+*.jsonl
+sub-manager/sub-store-data/
+sub-manager/rules/acl4ssr/
+
+# OS / Editor
+.DS_Store
+__pycache__/
+*.pyc

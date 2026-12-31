@@ -1,0 +1,14 @@
+{
+  "dns": {
+    "strategy": "ipv4_only"
+  },
+  "experimental": {},
+  "log": {
+    "level": "error"
+  },
+  "route": {
+    "default_domain_resolver": "local",
+    "final": "direct",
+    "rule_set": []
+  }
+}
